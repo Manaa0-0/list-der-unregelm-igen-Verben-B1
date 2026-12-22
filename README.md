@@ -1,28 +1,34 @@
-# Liste der unregelmäßigen Verben B1 · Pro
+# German Verbs Anki Decks · Pro
 
-Anki deck with 127 irregular German verbs from Studio 21, upgraded for professional spaced repetition.
+Professional Anki packages for German irregular verbs and verbs with fixed prepositions.
 
 ## Contents
 
-- `german_irregular_verbs.apkg` — Anki package with 127 trilingual flashcards
+- `german_irregular_verbs.apkg` — 127 irregular German verbs
+- `Liste der Verben mit Präpositionen.apkg` — 59 verb–preposition entries from the Studio 21 list
 
-## Features
+## Shared features
 
 - Dark-mode and light-mode styling with responsive card layout
 - Color-coded infinitive, present, past, participle, prefixes, and changed stems
-- German definitions for every verb
+- German definitions
 - English and Arabic translations
-- Synonyms for each verb
 - A2–C2 examples with German, English, and Arabic translations
 - 24 editable fields per note
 
+## Preposition deck
+
+- 32 Akkusativ and 27 Dativ entries
+- Separate `Preposition_Case` field for focused practice
+- Separate notes for verbs with two prepositions, such as `sich freuen über/auf` and `führen mit/zu`
+
 ## Import to Anki
 
-1. Download `german_irregular_verbs.apkg`.
+1. Download the desired `.apkg` file.
 2. Open Anki and go to **Files > Import**.
-3. Select the `.apkg` file.
+3. Select the package.
 
-The package uses Anki's compatibility format and was test-imported with Anki 2.1.54.
+Both packages use Anki's compatibility format and were test-imported with Anki 2.1.54.
 
 ## Color Legend
 
@@ -32,7 +38,7 @@ The package uses Anki's compatibility format and was test-imported with Anki 2.1
 | Purple | Present tense |
 | Green | Past tense and participle stem |
 | Amber | Participle `ge-` prefix |
-| Dark orange | Separable prefix |
+| Dark orange | Separable prefix or preposition |
 | Red | Changed stem or ending |
 
 ## Example Levels
