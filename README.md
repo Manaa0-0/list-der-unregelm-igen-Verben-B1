@@ -13,9 +13,8 @@ Anki deck with 127 irregular German verbs from Studio 21, upgraded for professio
 - German definitions for every verb
 - English and Arabic translations
 - Synonyms for each verb
-- A2 example with German, English, and Arabic
-- Additional B1, B2, C1, and C2 example sentences in German
-- 16 editable fields per note
+- A2–C2 examples with German, English, and Arabic translations
+- 24 editable fields per note
 
 ## Import to Anki
 
@@ -39,4 +38,4 @@ The package uses Anki's compatibility format and was test-imported with Anki 2.1
 ## Example Levels
 
 - **A2:** German, English, and Arabic
-- **B1–C2:** German example sentences with increasing grammatical complexity
+- **B1–C2:** German, English, and Arabic example sentences with increasing grammatical complexity
